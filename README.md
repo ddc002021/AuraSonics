@@ -7,7 +7,7 @@
 ## Student Information
 
 **Name:** Dany Chahine  
-**Student ID:** 202107582
+**Student ID:** 202107582  
 **Course:** EECE798S
 
 ---
@@ -199,3 +199,5 @@ pip install -r requirements.txt
 # 3. Configure environment
 echo "OPENAI_API_KEY=your_key_here" > .env
 ```
+### Demo Video
+https://github.com/user-attachments/assets/eaed7a9f-f7a2-4871-9594-75d076371895
